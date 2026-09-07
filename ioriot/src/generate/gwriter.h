@@ -79,7 +79,7 @@ void gwriter_write(gwriter_s *w, struct gtask_s_ *t);
  * @brief Entry function of the writer pthread
  *
  * @param data A pointer to the writer object
- * @return Always returns a NULL pointer if it doesnt crash!
+ * @return Always returns a NULL pointer if it doesn't crash!
  */
 void* gwriter_pthread_start(void *data);
 

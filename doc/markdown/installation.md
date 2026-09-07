@@ -47,7 +47,7 @@ export KERNEL=3.10.0-957.1.3.el7.x86_64
 make dockerbuild
 ```
 
-Keep in mind that ther Kernel version must be a valid kernel version of CentOS 7!
+Keep in mind that the Kernel version must be a valid kernel version of CentOS 7!
 
 The above command will fetch a CentOS 7 base image and will install all for the build required packages. Depending on the network speed the whole procedure can take quite a while. I/O Riot will be compiled via Docker to directory ``./docker/opt/ioriot``. That directory can be distributed to ``/opt/ioriot`` to all boxes with that particular running kernel version.
 

@@ -89,9 +89,9 @@ amap_s* amap_new_mmapped(const long size)
 }
 
 /**
- * @brief Destroys a mmap object
+ * @brief Destroys an amap object
  *
- * @a The new amap object
+ * @param a The amap object
  */
 void amap_destroy(amap_s* a)
 {
@@ -120,11 +120,11 @@ void amap_destroy(amap_s* a)
 }
 
 /**
- * @brief Resets a mmap object
+ * @brief Resets an amap object
  *
  * This resets all entries to NULL.
  *
- * @a The new amap object
+ * @param a The amap object
  */
 void amap_reset(amap_s* a)
 {
@@ -256,7 +256,7 @@ void amap_test(void)
     _amap_test(a);
     amap_destroy(a);
 
-    Put("amap: Another test with non-alligned size");
+    Put("amap: Another test with non-aligned size");
     a = amap_new(1024*1024*10+1);
     _amap_test(a);
     amap_destroy(a);

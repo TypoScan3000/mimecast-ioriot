@@ -93,7 +93,7 @@ void gparser_extract(gparser_s *p, gtask_s *t)
 
     if (ret == SUCCESS) {
 
-        // Check for the existance of mandatory values!
+        // Check for the existence of mandatory values!
         if (t->pid < 0 || t->tid < 0) {
             Cleanup(ERROR);
 
@@ -105,7 +105,7 @@ void gparser_extract(gparser_s *p, gtask_s *t)
         }
 
         // We are inserting ".ioriot/NAME" to the paths. This enables us to
-        // run multiple tests simoultaneously.
+        // run multiple tests simultaneously.
 
         if (t->path) {
             if (!mounts_transform_path(g->mps, g->name,

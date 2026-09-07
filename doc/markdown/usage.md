@@ -207,7 +207,7 @@ It is beneficial to read ``io.replay`` from RAMdisk so that we are not interferi
 
 *Init and replay in one go*
 
-It is posisble to initialise the test and run the test with one single command, just replace option `-r` with `-R`:
+It is possible to initialise the test and run the test with one single command, just replace option `-r` with `-R`:
 
 ```sh
 sudo ioriot -R io.replay

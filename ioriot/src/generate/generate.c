@@ -52,7 +52,7 @@ generate_s* generate_new(options_s *opts)
 
 void generate_destroy(generate_s *g)
 {
-    // TODO: Also clean the contets of these maps
+    // TODO: Also clean the contents of these maps
     amap_destroy(g->pid_map);
     hmap_destroy(g->vsize_map);
     hmap_destroy(g->mmap_map);

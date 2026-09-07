@@ -24,7 +24,7 @@
 void _write_random_to_stream(FILE *fp, unsigned long bytes)
 {
     char *buf = NULL;
-    int max_chunk = 50000000; // 50 mebibyetes
+    int max_chunk = 50000000; // 50 mebibytes
 
     for (;;) {
         if (bytes > max_chunk) {

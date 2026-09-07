@@ -30,7 +30,7 @@ status_e gioop_run(gwriter_s *w, gtask_s *t)
     // a pointer to it at t->gprocess
     generate_gprocess_by_realpid(g, t);
 
-    // One of the open syscalls may openes a file handle succesfully
+    // One of the open syscalls may open a file handle successfully
     if (Eq(t->op, "open")) {
         Cleanup(gioop_open(w, t, g));
 

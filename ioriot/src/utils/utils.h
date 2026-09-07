@@ -48,7 +48,7 @@
  *
  * This function is used in conjunction with malloc() and co. It
  * introduces an extra sanity check whether the memory could be
- * allocated successfully or not. If not it will print out a error
+ * allocated successfully or not. If not it will print out an error
  * message stating the position in the source code where the memory
  * allocation failed!
  *
@@ -65,7 +65,7 @@ void* notnull(void *p, char *file, int line, int count);
  *
  * This function is used in conjunction with fopen(). It
  * introduces an extra sanity check whether the file could be
- * opened successfully or not. If not it will print out a error
+ * opened successfully or not. If not it will print out an error
  * message stating the position in the source code where the open
  * failed!
  *
@@ -82,7 +82,7 @@ FILE* fnotnull(FILE *fd, const char *path, char *file, int line);
  *
  * This function is used in conjunction with mmap() and co. It
  * introduces an extra sanity check whether the memory could be
- * allocated successfully or not. If not it will print out a error
+ * allocated successfully or not. If not it will print out an error
  * message stating the position in the source code where the memory
  * allocation failed!
  *

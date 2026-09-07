@@ -95,7 +95,7 @@ void init_parent_dir(vsize_s *v, const char *path)
 void vsize_open(vsize_s *v, void *vfd, const char *path, const int flags)
 {
 
-    // v->updates == 0 means, that this is the first occurance of
+    // v->updates == 0 means, that this is the first occurrence of
     // this path and we didn't initialise it (means we didn't ensure that
     // we want to create all parent directories etc.)
 
